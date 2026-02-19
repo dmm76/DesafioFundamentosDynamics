@@ -22,7 +22,7 @@ O projeto parte de um código inicial com trechos marcados com **`TODO`**, e a t
 
 O projeto gira em torno da classe **`Estacionamento`**, conforme o diagrama abaixo:
 
-![Diagrama de classe do Estacionamento](UTILS/IMAGES/diagrama_classe_estacionamento.png)
+![Diagrama de classe do Estacionamento](utils/images/diagrama_classe_estacionamento.png)
 
 ---
 
